@@ -1,0 +1,44 @@
+<p>**●●●As histórias do projeto:**</p>
+<p> **Ajustes iniciais do projeto** </p>
+<p>● Definição final do que vai ser o sistema</p>
+<p>● Definição as tecnologias a serem usadas</p>
+<p>● Criação do repositório no github</p>
+<p>● Escrita e organização de histórias no backlog</p>
+<p>● Sketches de modelos</p>
+<p>**Homepage**</p>
+<p>● Estrutura HTML</p>
+<p>● Funcional JS</p>
+<p>● Estilo CSS</p>
+<p>● Conectar com o Banco</p>
+<p>**CRUD Usuários**</p>
+<p>● criar a tabela no banco</p>
+<p>● criar interface</p>
+<p>● configurar a conexão com o banco</p>
+<p>**CRUD Vendas**</p>
+<p>● criar a tabela no banco</p>
+<p>● criar interface</p>
+<p>● configurar a conexão com o banco</p>
+<p>**CRUD Produtos**</p>
+<p>● criar a tabela no banco</p>
+<p>● criar interface</p>
+<p>● configurar a conexão com o banco</p>
+<p>**Login (autenticação) de usuários**</p>
+<p>● criar interface</p>
+<p>● configurar a conexão com o banco</p>
+<p>Carrinho de compra**</p>
+<p>● criar a interface</p>
+<p>● parte funcional JS</p>
+<p>**Área de suporte ao usuário**</p>
+<p>● criar a interface</p>
+<p>● formulário de contato</p>
+<p>**Página que exibe informações sobre a empresa**</p>
+<p>● criar a interface</p>
+<p>● missão</p>
+<p>● visão</p>
+<p>● valores</p>
+<p>**●●●Requisitos não funcionais:**</p>
+<p>● Usuários deverão operar o sistema após 1 dia de treinamento. (Usabilidade)</p>
+<p>● O sistema deverá estar disponível 99% do tempo. (Confiabilidade)</p>
+<p>● O sistema deverá funcionar no pc.</p>
+<p>● O sistema deverá ter compatibilidade com Microsoft Windows, macOS, Linux</p>
+
