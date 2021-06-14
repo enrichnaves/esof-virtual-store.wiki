@@ -1,0 +1,11 @@
+Projeto Arquitetural
+
+Decidimos utilizar o padrão MVC e dessa forma no model ficaram o banco de dados com os modelos de um curso (produto) e o modelo de cliente. Na parte do view ficaram todas a telas do sistema, ou seja, o que roda no navegador do usuário. Já no controller seria a parte do backend, o que controla o sistema.
+
+O diagrama da arquitetura usada foi este:
+
+!https://i.imgur.com/8Yi6dUP.jpg!
+
+Projeto de componentes:
+
+!https://i.imgur.com/RW4WyM8.jpg!
