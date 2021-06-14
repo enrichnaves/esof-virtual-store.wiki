@@ -2,5 +2,5 @@ O software é uma loja virtual ou e-commerce. Ele foi desenvolvido para vender q
 
 O e-commerce é um grande meio de vendas, que vem crescendo e evoluindo cada vez mais, com isso decidimos criar nossa própria loja virtual, onde o principal objetivo é ser simples e prática no qual qualquer pessoa poderá realizar compras rápidas e sem dúvidas.
 
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+[![DEMONSTRAÇÃO DO SITE FUNCIONANDO](https://img.youtube.com/vi/O_KkpTAr5aQ/0.jpg)](https://www.youtube.com/watch?v=O_KkpTAr5aQ)
 
