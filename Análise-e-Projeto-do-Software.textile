@@ -1,4 +1,4 @@
-Projeto Arquitetural
+● Projeto Arquitetural
 
 Decidimos utilizar o padrão MVC e dessa forma no model ficaram o banco de dados com os modelos de um curso (produto) e o modelo de cliente. Na parte do view ficaram todas a telas do sistema, ou seja, o que roda no navegador do usuário. Já no controller seria a parte do backend, o que controla o sistema.
 
@@ -9,3 +9,27 @@ O diagrama da arquitetura usada foi este:
 Projeto de componentes:
 
 !https://i.imgur.com/RW4WyM8.jpg!
+
+● Propriedades e princípios de projeto.
+
+* Utilizamos integridade conceitual onde temos os nomes de campos padrões, que facilita o uso e o entendimento do nosso sistema web.
+
+Código:  <input type="text" placeholder="user" name ="user_login"  value="" required/>
+  <input type="password" placeholder="password" name ="password_login" value="" required/>
+	
+* Utilizamos ocultamento de informação, onde temos um campo de senha com o tipo PASSWORD, que camufla a senha enquanto está sendo digitada, para que o usuário tenha mais privacidade em digitar sua senha perto de outras pessoas.
+
+Código:  <input type="password" placeholder="password" name ="password_login" value="" required/>
+
+* Utilizamos coesão, onde temos funções que cumprem apenas o seu papel. Exemplo a seguir mostra uma função que não deixa colocar espaços no username.
+
+Código:
+
+function mascaraUsername(i){
+    var v = i.value;
+    if (v.indexOf(" ") != -1){
+        i.value = v.substring(0, v.length - 1);
+        return;
+    }
+ }
+
