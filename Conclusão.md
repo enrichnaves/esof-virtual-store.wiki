@@ -1,0 +1,1 @@
+O trabalho foi essencial para colocarmos em prática todo conceito visto em aula, principalmente sobre a metodologia Scrum, que é tão importante ter uma experiência prática, para entrar no mercado de trabalho com mais noções práticas sobre a metodologia.
