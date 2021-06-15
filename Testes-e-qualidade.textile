@@ -1,0 +1,9 @@
+O software além de ter sido testado a todo momento pela equipe desenvolvedora, realizamos testes com familiares próximos a fim de saber como estava sendo a experiência tanto com as funcionalidades, quanto com o design mais simples que foi adotado no site.
+
+Nos utilizamos a própria linguagem de programação para testar criando funções de teste para verificar se as funções principais estavam realmente retornando os resultados esperados para o sistema.
+
+Como exemplo podemos citar a função de adicionar um produto ao carrinho que possui uma função para testa-la.
+
+!https://i.imgur.com/IIKCBdb.jpg!
+
+Como testamos todas as funções e funcionalidades extensivamente assim que fomos desenvolvendo todos os aspectos do projeto foram testados. Nem todos por testes automatizados, mas 100% foi testado durante o desenvolvimento.
