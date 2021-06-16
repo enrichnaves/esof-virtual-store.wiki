@@ -20,4 +20,4 @@ A produtividade do time
 
 ● No primeiro sprint, onde estávamos tendo a primeira experiência com a plataforma, realizamos um transbordo para o sprint 2 e onde realmente começamos, realizar as tarefas do trabalho.
 
-● O backlog final foi o mesmo do backlog final pois seguimos o que tinhamos planejado até o final do projeto.
+● O backlog final foi o mesmo do backlog inicial pois seguimos o que tinhamos planejado até o final do projeto.
